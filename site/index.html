@@ -5,8 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PubChem ToxInfo CAS Retriever — Toxicological information from PubChem by CAS number</title>
   <meta name="description" content="Asynchronous Python script to retrieve toxicological information, IUPAC names, SMILES, synonyms, and literature references from PubChem using CAS numbers.">
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#070b12" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f9fb" media="(prefers-color-scheme: light)">
+  <link rel="canonical" href="https://glsalierno.github.io/pubchem-toxinfo-cas-retriever/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PubChem ToxInfo CAS Retriever">
+  <meta property="og:title" content="PubChem ToxInfo CAS Retriever — Toxicological information from PubChem by CAS number">
+  <meta property="og:description" content="Asynchronous Python script to retrieve toxicological information, IUPAC names, SMILES, synonyms, and literature references from PubChem using CAS numbers.">
+  <meta property="og:url" content="https://glsalierno.github.io/pubchem-toxinfo-cas-retriever/">
+  <meta property="og:image" content="https://glsalierno.github.io/pubchem-toxinfo-cas-retriever/assets/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PubChem ToxInfo CAS Retriever — Toxicological information from PubChem by CAS number">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PubChem ToxInfo CAS Retriever — Toxicological information from PubChem by CAS number">
+  <meta name="twitter:description" content="Asynchronous Python script to retrieve toxicological information, IUPAC names, SMILES, synonyms, and literature references from PubChem using CAS numbers.">
+  <meta name="twitter:image" content="https://glsalierno.github.io/pubchem-toxinfo-cas-retriever/assets/og-preview.png">
+  <meta name="twitter:image:alt" content="PubChem ToxInfo CAS Retriever — Toxicological information from PubChem by CAS number">
+  <link rel="preload" href="vendor/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vendor/pico-2.1.1.jade.min.css">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -27,6 +47,7 @@
 
   <main id="main">
     <section class="intro" aria-labelledby="title">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="wrap intro-grid solo">
         <div>
           <p class="release-line"><a class="version" href="https://github.com/glsalierno/pubchem-toxinfo-cas-retriever/releases/tag/PubChem_retrieval">v1.0.0</a></p>
@@ -77,11 +98,11 @@
           <div class="commands">
             <div class="terminal">
               <h4>Python requirements</h4>
-              <pre tabindex="0" role="region" aria-label="Python requirements commands"><code>python -m pip install -r requirements.txt</code></pre>
+              <div class="codeblock"><button type="button" class="copy-btn" data-copy hidden aria-label="Copy Python requirements commands">Copy</button><pre tabindex="0" role="region" aria-label="Python requirements commands"><code>python -m pip install -r requirements.txt</code></pre></div>
             </div>
             <div class="terminal">
               <h4>Batch lookup</h4>
-              <pre tabindex="0" role="region" aria-label="Batch lookup commands"><code>python get_toxinfo_by_cas6.py --log-level INFO 67-56-1 64-17-5</code></pre>
+              <div class="codeblock"><button type="button" class="copy-btn" data-copy hidden aria-label="Copy Batch lookup commands">Copy</button><pre tabindex="0" role="region" aria-label="Batch lookup commands"><code>python get_toxinfo_by_cas6.py --log-level INFO 67-56-1 64-17-5</code></pre></div>
             </div>
           </div>
           <p class="note">This writes <code>tox_data.json</code> and <code>tox_data.xlsx</code>. PubChem matches and annotations are research leads, not independent CAS validation or hazard classifications.</p>
@@ -165,6 +186,19 @@
             <li><span>Concept DOI (all versions)</span><a href="https://doi.org/10.5281/zenodo.18475355">10.5281/zenodo.18475355</a></li>
             <li><span>Version DOI (v1.0.0)</span><a href="https://doi.org/10.5281/zenodo.18475356">10.5281/zenodo.18475356</a></li>
           </ul>
+        
+          <div class="codeblock citation-bib">
+            <p class="codeblock-label" id="bibtex-label">BibTeX</p>
+            <button type="button" class="copy-btn" data-copy hidden aria-label="Copy BibTeX citation">Copy</button>
+            <pre tabindex="0" role="region" aria-labelledby="bibtex-label"><code>@software{salierno_pubchem_toxinfo_cas_retriever_2026,
+  author  = {Salierno, Gabriel},
+  title   = {{PubChem ToxInfo CAS Retriever}},
+  year    = {2026},
+  version = {1.0.0},
+  doi     = {10.5281/zenodo.18475355},
+  url     = {https://github.com/glsalierno/pubchem-toxinfo-cas-retriever}
+}</code></pre>
+          </div>
         </div>
       </div>
     </section>
@@ -183,5 +217,6 @@
       </nav>
     </div>
   </footer>
+  <script src="site.js" defer></script>
 </body>
 </html>
