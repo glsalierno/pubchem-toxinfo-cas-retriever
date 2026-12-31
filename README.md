@@ -5,6 +5,8 @@
 
 Asynchronous Python script to retrieve toxicological information, IUPAC names, SMILES, synonyms, names, and literature references from PubChem for CAS numbers using PUG REST API. Exports to JSON/Excel.
 
+Landing page: [pubchem-toxinfo-cas-retriever site](https://glsalierno.github.io/pubchem-toxinfo-cas-retriever/) (published from `site/` once GitHub Pages is enabled).
+
 ## Key Features
 - Asynchronous client with one paced request stream per batch.
 - Extracts tox data, IUPAC/SMILES, synonyms, and literature refs.
